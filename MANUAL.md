@@ -168,7 +168,7 @@ Los archivos vigentes tienen 41 columnas: 40 de atributos y una de conteo.
 
 ### 4.3 Catálogo de programas
 
-`Fuentes/Programas.xlsx` es obligatorio. Debe contener una columna cuyo encabezado incluya `SNIES` y `PROGRAMA` (en el catálogo vigente, `CODIGO_SNIES_DEL_PROGRAMA`). Solo se admite la extensión `.xlsx`; el nombre puede variar en mayúsculas (se emite un aviso si difiere de `Programas.xlsx`).
+`Fuentes/Programas.xlsx` es el documento de salida generado por la herramienta ETL-PROGRAMAS-SNIES ([repositorio](https://github.com/dirplaneacionun/ETL-PROGRAMAS-SNIES)). Es obligatorio. Debe contener una columna cuyo encabezado incluya `SNIES` y `PROGRAMA` (en el catálogo vigente, `CODIGO_SNIES_DEL_PROGRAMA`). Solo se admite la extensión `.xlsx`; el nombre puede variar en mayúsculas (se emite un aviso si difiere de `Programas.xlsx`).
 
 Función del catálogo: informar los códigos SNIES presentes en los datos que no figuran en el catálogo. Este control es **informativo**; no excluye filas.
 

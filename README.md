@@ -203,7 +203,7 @@ Cada población dispone de una carpeta con un archivo `.xlsx` por año. Condicio
 
 ### 7.2 Catálogo de programas
 
-`Fuentes/Programas.xlsx` es obligatorio. Debe contener una columna cuyo encabezado incluya las palabras `SNIES` y `PROGRAMA` (por ejemplo, `CODIGO_SNIES_DEL_PROGRAMA`). El catálogo se utiliza únicamente para emitir un aviso informativo cuando un código SNIES presente en los datos no figura en el catálogo; **esas filas se conservan**.
+`Fuentes/Programas.xlsx` es el documento de salida generado por la herramienta ETL-PROGRAMAS-SNIES ([repositorio](https://github.com/dirplaneacionun/ETL-PROGRAMAS-SNIES)). Es obligatorio. Debe contener una columna cuyo encabezado incluya las palabras `SNIES` y `PROGRAMA` (por ejemplo, `CODIGO_SNIES_DEL_PROGRAMA`). El catálogo se utiliza únicamente para emitir un aviso informativo cuando un código SNIES presente en los datos no figura en el catálogo; **esas filas se conservan**.
 
 ## 8. Configuración
 
