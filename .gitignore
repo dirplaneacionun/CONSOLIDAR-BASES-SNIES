@@ -1,0 +1,34 @@
+# =============================================================================
+# CONSOLIDAR-BASES-SNIES — archivos excluidos del control de versiones
+#
+# Se versionan intencionalmente los datos de entrada (carpetas de población y
+# Fuentes), los resultados (Salidas) y los registros (Logs), de modo que el
+# proyecto sea reproducible y comprensible tras clonarlo. Solo se excluyen
+# archivos transitorios, temporales y de entorno.
+# =============================================================================
+
+# --- Archivos transitorios de la herramienta ---------------------------------
+# Bloqueo de ejecución única y temporales de escritura atómica
+/Scripts/.etl_consolidacion.lock
+*.tmp
+
+# --- Temporales de Excel -----------------------------------------------------
+~$*
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Editores y sistema operativo --------------------------------------------
+.vscode/
+.idea/
+.claude/settings.local.json
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,13 @@
+# ETL — Consolidación SNIES Colombia (Scripts/etl_consolidacion.py)
+# Instalación: pip install -r requirements.txt
+# Versiones validadas con Python 3.14. Todas se fijan con '==' para garantizar la
+# reproducibilidad, excepto pandas, que admite los parches 3.0.x.
+# Antes de actualizar alguna, ejecutar el pipeline con --base-dir sobre una copia
+# y comparar los Parquets resultantes.
+
+pandas>=3.0.3,<3.1       # validado con 3.0.3, 3.0.5 y 3.0.6 (salida idéntica); engine="calamine" requiere >= 2.2
+numpy==2.5.1             # dependencia de pandas, fijada para reproducibilidad
+pyarrow==25.0.1          # escritura Parquet y concat_tables(promote_options=...)
+python-calamine==0.8.2   # lectura Excel rápida y apta para hilos (motor principal)
+openpyxl==3.1.5          # motor de respaldo si python-calamine no está disponible
+rich==15.0.0             # consola: logs, barras de progreso y tablas
