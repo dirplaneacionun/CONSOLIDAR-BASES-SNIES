@@ -1,0 +1,179 @@
+11:08:44 INFO     Motor Excel: calamine (4 hilo(s))
+11:08:44 INFO     Log de ejecucion: C:\Users\David\Desktop\CONSOLIDAR-BASES-SNIES\Logs\etl_2026-11-27_11-08-44.log
+11:08:44 INFO     Comando: C:\Users\David\Desktop\CONSOLIDAR-BASES-SNIES\Scripts\etl_consolidacion.py
+11:08:44 INFO     Versiones: python 3.14.6, pandas 3.0.5
+11:08:45 INFO     Programas.xlsx cargado: 32,285 codigos SNIES validos (columna: 'CODIGO_SNIES_DEL_PROGRAMA')
+11:09:07 INFO     Estudiantes admitidos 2014.xlsx: 10 codigo(s) SNIES no en Programas.xlsx: [2573, 3663, 14853, 15704, 15707, 52033, 52448, 52453, 55327, 101662]
+11:09:07 INFO     Estudiantes admitidos 2014.xlsx: 0 excluidos por SNIES invalido (de 35,772 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2015.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [101662]
+11:09:07 INFO     Estudiantes admitidos 2015.xlsx: 0 excluidos por SNIES invalido (de 37,614 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2016.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [101662]
+11:09:07 INFO     Estudiantes admitidos 2016.xlsx: 0 excluidos por SNIES invalido (de 41,219 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2017.xlsx: 0 excluidos por SNIES invalido (de 45,273 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2018.xlsx: 0 excluidos por SNIES invalido (de 43,294 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2019.xlsx: 0 excluidos por SNIES invalido (de 46,281 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2020.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:09:07 INFO     Estudiantes admitidos 2020.xlsx: 0 excluidos por SNIES invalido (de 49,614 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2021.xlsx: 0 excluidos por SNIES invalido (de 52,947 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2022.xlsx: 0 excluidos por SNIES invalido (de 49,953 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2023.xlsx: 0 excluidos por SNIES invalido (de 52,334 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2024.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [116537]
+11:09:07 INFO     Estudiantes admitidos 2024.xlsx: 0 excluidos por SNIES invalido (de 55,049 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 INFO     Estudiantes admitidos 2025.xlsx: 0 excluidos por SNIES invalido (de 70,013 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:07 WARNING  12 codigo(s) SNIES no presentes en Programas.xlsx (5 archivo(s)). Muestra: [2573, 3663, 14853, 15704, 15707, 51866, 52033, 52448, 52453, 55327]. Detalle por archivo en el log.
+11:09:08 INFO     Columna 'ID_AREA': 3,645 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 3645}
+11:09:10 INFO     Columna 'ID_SEXO': 763 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin información': 763}
+11:09:12 INFO     Columna 'ID_NUCLEO': 9,560 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 6730, 'Sin información': 2830}
+11:09:13 INFO     Estudiantes admitidos — V1 Filas: OK
+11:09:13 INFO     Estudiantes admitidos — V2 Años: OK
+11:09:13 INFO     Estudiantes admitidos — V3 Conteo: OK
+11:09:13 INFO     Estudiantes admitidos — V4 SNIES: OK
+11:09:13 INFO     Estudiantes admitidos — V5 Columnas: OK
+11:09:13 INFO     Estudiantes admitidos — V6 Tipos: OK
+11:09:13 INFO     Estudiantes admitidos — V7 Universal: OK
+11:09:13 INFO     Estudiantes admitidos — V8 Schema: OK
+11:09:13 INFO     Estudiantes admitidos — V9 Cobertura: OK
+11:09:13 INFO     Estudiantes admitidos — V10 Año-archivo: OK
+11:09:15 INFO     Estudiantes admitidos: 12 archivos, 579,363 leidas, 0 filtradas, 579,363 finales, 42 cols, 5.95 MB, 29.6s
+11:09:38 INFO     Estudiantes inscritos 2014.xlsx: 12 codigo(s) SNIES no en Programas.xlsx: [2573, 3663, 14128, 14853, 15704, 15707, 52033, 52039, 52448, 52453, 55327, 101662]
+11:09:38 INFO     Estudiantes inscritos 2014.xlsx: 0 excluidos por SNIES invalido (de 38,475 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2015.xlsx: 3 codigo(s) SNIES no en Programas.xlsx: [52039, 52448, 101662]
+11:09:38 INFO     Estudiantes inscritos 2015.xlsx: 0 excluidos por SNIES invalido (de 40,419 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2016.xlsx: 340 filas filtradas por SNIES no numerico (texto): {'SIN PROGRAMA ESPECÍFICO': 340}
+11:09:38 INFO     Estudiantes inscritos 2016.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [101662]
+11:09:38 INFO     Estudiantes inscritos 2016.xlsx: 340 excluidos por SNIES invalido (de 42,764 filas): texto 340, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2017.xlsx: 488 filas filtradas por SNIES no numerico (texto): {'SIN PROGRAMA ESPECIFICO': 488}
+11:09:38 INFO     Estudiantes inscritos 2017.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [101662]
+11:09:38 INFO     Estudiantes inscritos 2017.xlsx: 488 excluidos por SNIES invalido (de 45,804 filas): texto 488, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2018.xlsx: 667 excluidos por SNIES invalido (de 44,756 filas): texto 0, vacio 0, cero 667, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2019.xlsx: 905 excluidos por SNIES invalido (de 50,200 filas): texto 0, vacio 0, cero 905, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2020.xlsx: 790 filas filtradas por SNIES no numerico (texto): {'SIN PROGRAMA ESPECIFICO': 790}
+11:09:38 INFO     Estudiantes inscritos 2020.xlsx: 790 excluidos por SNIES invalido (de 52,390 filas): texto 790, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2021.xlsx: 813 filas filtradas por SNIES no numerico (texto): {'Sin programa especifico': 813}
+11:09:38 INFO     Estudiantes inscritos 2021.xlsx: 813 excluidos por SNIES invalido (de 53,800 filas): texto 813, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2022.xlsx: 834 filas filtradas por SNIES no numerico (texto): {'Sin programa especifico': 834}
+11:09:38 INFO     Estudiantes inscritos 2022.xlsx: 834 excluidos por SNIES invalido (de 53,005 filas): texto 834, vacio 0, cero 0, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2023.xlsx: 854 excluidos por SNIES invalido (de 55,737 filas): texto 0, vacio 0, cero 854, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2024.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [116537]
+11:09:38 INFO     Estudiantes inscritos 2024.xlsx: 833 excluidos por SNIES invalido (de 59,651 filas): texto 0, vacio 0, cero 833, negativo 0, decimal 0
+11:09:38 INFO     Estudiantes inscritos 2025.xlsx: 932 excluidos por SNIES invalido (de 79,657 filas): texto 0, vacio 0, cero 932, negativo 0, decimal 0
+11:09:38 WARNING  13 codigo(s) SNIES no presentes en Programas.xlsx (5 archivo(s)). Muestra: [2573, 3663, 14128, 14853, 15704, 15707, 52033, 52039, 52448, 52453]. Detalle por archivo en el log.
+11:09:39 INFO     Columna 'ID_AREA': 9,853 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 9853}
+11:09:43 INFO     Columna 'ID_NUCLEO': 12,900 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 12900}
+11:09:45 INFO     Estudiantes inscritos — V1 Filas: OK
+11:09:45 INFO     Estudiantes inscritos — V2 Años: OK
+11:09:45 INFO     Estudiantes inscritos — V3 Conteo: OK
+11:09:45 INFO     Estudiantes inscritos — V4 SNIES: OK
+11:09:45 INFO     Estudiantes inscritos — V5 Columnas: OK
+11:09:45 INFO     Estudiantes inscritos — V6 Tipos: OK
+11:09:45 INFO     Estudiantes inscritos — V7 Universal: OK
+11:09:45 INFO     Estudiantes inscritos — V8 Schema: OK
+11:09:45 INFO     Estudiantes inscritos — V9 Cobertura: OK
+11:09:45 INFO     Estudiantes inscritos — V10 Año-archivo: OK
+11:09:46 INFO     Estudiantes inscritos: 12 archivos, 616,658 leidas, 7,456 filtradas, 609,202 finales, 42 cols, 5.58 MB, 30.9s
+11:10:06 INFO     Estudiantes matriculados en primer curso 2014.xlsx: 6 codigo(s) SNIES no en Programas.xlsx: [2573, 3663, 52033, 52038, 52453, 55327]
+11:10:06 INFO     Estudiantes matriculados en primer curso 2014.xlsx: 0 excluidos por SNIES invalido (de 34,482 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2015.xlsx: 3 codigo(s) SNIES no en Programas.xlsx: [52453, 55352, 101662]
+11:10:06 INFO     Estudiantes matriculados en primer curso 2015.xlsx: 0 excluidos por SNIES invalido (de 35,453 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2016.xlsx: 0 excluidos por SNIES invalido (de 42,067 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2017.xlsx: 0 excluidos por SNIES invalido (de 44,255 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2018.xlsx: 0 excluidos por SNIES invalido (de 40,918 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2019.xlsx: 0 excluidos por SNIES invalido (de 44,179 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2020.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:10:06 INFO     Estudiantes matriculados en primer curso 2020.xlsx: 0 excluidos por SNIES invalido (de 45,342 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2021.xlsx: 0 excluidos por SNIES invalido (de 47,221 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2022.xlsx: 0 excluidos por SNIES invalido (de 47,273 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2023.xlsx: 0 excluidos por SNIES invalido (de 49,263 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2024.xlsx: 0 excluidos por SNIES invalido (de 52,874 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 INFO     Estudiantes matriculados en primer curso 2025.xlsx: 0 excluidos por SNIES invalido (de 66,582 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:06 WARNING  9 codigo(s) SNIES no presentes en Programas.xlsx (3 archivo(s)). Muestra: [2573, 3663, 51866, 52033, 52038, 52453, 55327, 55352, 101662]. Detalle por archivo en el log.
+11:10:07 INFO     Columna 'ID_AREA': 397 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 397}
+11:10:09 INFO     Columna 'AÑO': 4 valor(es) recuperados tras limpiar artefactos de codificacion. Muestra: {"'<U+FEFF>2021'": 4}
+11:10:10 INFO     Columna 'ID_NUCLEO': 5,771 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 5771}
+11:10:11 INFO     Estudiantes matriculados en primer curso — V1 Filas: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V2 Años: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V3 Conteo: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V4 SNIES: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V5 Columnas: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V6 Tipos: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V7 Universal: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V8 Schema: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V9 Cobertura: OK
+11:10:11 INFO     Estudiantes matriculados en primer curso — V10 Año-archivo: OK
+11:10:12 INFO     Estudiantes matriculados en primer curso: 12 archivos, 549,909 leidas, 0 filtradas, 549,909 finales, 42 cols, 5.16 MB, 26.2s
+11:10:43 INFO     Estudiantes matriculados 2014.xlsx: 53 codigo(s) SNIES no en Programas.xlsx: [2573, 3663, 15168, 51865, 51866, 52033, 52038, 52039, 52453, 52578, 55212, 55214, 55217, 55219, 55222, 55223, 55232, 55234, 55237, 55238, 55257, 55259, 55265, 55273, 55283, 55287, 55288, 55289, 55290, 55291, 55292, 55300, 55308, 55309, 55313, 55322, 55327, 55328, 55342, 55345, 55352, 55359, 55365, 55372, 55382, 55385, 55386, 55389, 55390, 55396, 55401, 55402, 55407]
+11:10:43 INFO     Estudiantes matriculados 2014.xlsx: 0 excluidos por SNIES invalido (de 60,838 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2015.xlsx: 8 codigo(s) SNIES no en Programas.xlsx: [51865, 51866, 52453, 55322, 55342, 55352, 55390, 101662]
+11:10:43 INFO     Estudiantes matriculados 2015.xlsx: 0 excluidos por SNIES invalido (de 59,996 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2016.xlsx: 2 codigo(s) SNIES no en Programas.xlsx: [51865, 51866]
+11:10:43 INFO     Estudiantes matriculados 2016.xlsx: 0 excluidos por SNIES invalido (de 60,363 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2017.xlsx: 2 codigo(s) SNIES no en Programas.xlsx: [51865, 51866]
+11:10:43 INFO     Estudiantes matriculados 2017.xlsx: 0 excluidos por SNIES invalido (de 65,382 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2018.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:10:43 INFO     Estudiantes matriculados 2018.xlsx: 0 excluidos por SNIES invalido (de 63,385 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2019.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:10:43 INFO     Estudiantes matriculados 2019.xlsx: 0 excluidos por SNIES invalido (de 70,232 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2020.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:10:43 INFO     Estudiantes matriculados 2020.xlsx: 0 excluidos por SNIES invalido (de 69,585 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2021.xlsx: 0 excluidos por SNIES invalido (de 70,607 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2022.xlsx: 0 excluidos por SNIES invalido (de 69,755 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2023.xlsx: 0 excluidos por SNIES invalido (de 72,373 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2024.xlsx: 0 excluidos por SNIES invalido (de 75,175 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 INFO     Estudiantes matriculados 2025.xlsx: 0 excluidos por SNIES invalido (de 108,327 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:10:43 WARNING  54 codigo(s) SNIES no presentes en Programas.xlsx (7 archivo(s)). Muestra: [2573, 3663, 15168, 51865, 51866, 52033, 52038, 52039, 52453, 52578]. Detalle por archivo en el log.
+11:10:44 INFO     Columna 'ID_AREA': 383 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 383}
+11:10:49 INFO     Columna 'ID_NUCLEO': 7,968 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 7968}
+11:10:51 INFO     Estudiantes matriculados — V1 Filas: OK
+11:10:51 INFO     Estudiantes matriculados — V2 Años: OK
+11:10:51 INFO     Estudiantes matriculados — V3 Conteo: OK
+11:10:51 INFO     Estudiantes matriculados — V4 SNIES: OK
+11:10:51 INFO     Estudiantes matriculados — V5 Columnas: OK
+11:10:51 INFO     Estudiantes matriculados — V6 Tipos: OK
+11:10:51 INFO     Estudiantes matriculados — V7 Universal: OK
+11:10:51 INFO     Estudiantes matriculados — V8 Schema: OK
+11:10:51 INFO     Estudiantes matriculados — V9 Cobertura: OK
+11:10:51 INFO     Estudiantes matriculados — V10 Año-archivo: OK
+11:10:53 INFO     Estudiantes matriculados: 12 archivos, 846,018 leidas, 0 filtradas, 846,018 finales, 42 cols, 6.80 MB, 40.0s
+11:11:12 INFO     Estudiantes graduados 2014.xlsx: 114 codigo(s) SNIES no en Programas.xlsx: [211, 1495, 2834, 3007, 3218, 3663, 4252, 4548, 8692, 9002, 9014, 10519, 12112, 13288, 13292, 13305, 13656, 13713, 13717, 13720, 13729, 13735, 13948, 14357, 14494, 14853, 15106, 15120, 15143, 15144, 15161, 15168, 15182, 15190, 15704, 15707, 19593, 19727, 21343, 51865, 52040, 52442, 52452, 52453, 52578, 55212, 55214, 55217, 55219, 55222, 55223, 55230, 55232, 55234, 55235, 55237, 55238, 55243, 55249, 55257, 55259, 55265, 55270, 55272, 55273, 55275, 55278, 55279, 55283, 55287, 55288, 55289, 55290, 55291, 55292, 55293, 55300, 55308, 55309, 55311, 55313, 55314, 55318, 55322, 55323, 55327, 55328, 55331, 55334, 55342, 55345, 55351, 55352, 55355, 55359, 55365, 55370, 55371, 55372, 55382, 55385, 55386, 55388, 55389, 55390, 55392, 55396, 55398, 55400, 55401, 55402, 55407, 101662, 102696]
+11:11:12 INFO     Estudiantes graduados 2014.xlsx: 0 excluidos por SNIES invalido (de 36,421 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2015.xlsx: 6 codigo(s) SNIES no en Programas.xlsx: [51865, 51866, 52027, 52037, 52442, 101662]
+11:11:12 INFO     Estudiantes graduados 2015.xlsx: 0 excluidos por SNIES invalido (de 34,475 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2016.xlsx: 2 codigo(s) SNIES no en Programas.xlsx: [51865, 51866]
+11:11:12 INFO     Estudiantes graduados 2016.xlsx: 0 excluidos por SNIES invalido (de 39,648 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2017.xlsx: 2 codigo(s) SNIES no en Programas.xlsx: [51865, 51866]
+11:11:12 INFO     Estudiantes graduados 2017.xlsx: 0 excluidos por SNIES invalido (de 38,885 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2018.xlsx: 0 excluidos por SNIES invalido (de 40,517 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2019.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:11:12 INFO     Estudiantes graduados 2019.xlsx: 0 excluidos por SNIES invalido (de 42,422 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2020.xlsx: 1 codigo(s) SNIES no en Programas.xlsx: [51866]
+11:11:12 INFO     Estudiantes graduados 2020.xlsx: 0 excluidos por SNIES invalido (de 42,189 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2021.xlsx: 0 excluidos por SNIES invalido (de 44,842 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2022.xlsx: 0 excluidos por SNIES invalido (de 45,424 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2023.xlsx: 0 excluidos por SNIES invalido (de 45,652 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2024.xlsx: 0 excluidos por SNIES invalido (de 46,540 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 INFO     Estudiantes graduados 2025.xlsx: 0 excluidos por SNIES invalido (de 48,838 filas): texto 0, vacio 0, cero 0, negativo 0, decimal 0
+11:11:12 WARNING  117 codigo(s) SNIES no presentes en Programas.xlsx (6 archivo(s)). Muestra: [211, 1495, 2834, 3007, 3218, 3663, 4252, 4548, 8692, 9002]. Detalle por archivo en el log.
+11:11:13 INFO     Columna 'ID_AREA': 138 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 138}
+11:11:15 INFO     Columna 'ID_NUCLEO': 138 valor(es) no numerico(s) de la fuente conservados tal cual. Muestra: {'Sin clasificar': 138}
+11:11:17 INFO     Estudiantes graduados — V1 Filas: OK
+11:11:17 INFO     Estudiantes graduados — V2 Años: OK
+11:11:17 INFO     Estudiantes graduados — V3 Conteo: OK
+11:11:17 INFO     Estudiantes graduados — V4 SNIES: OK
+11:11:17 INFO     Estudiantes graduados — V5 Columnas: OK
+11:11:17 INFO     Estudiantes graduados — V6 Tipos: OK
+11:11:17 INFO     Estudiantes graduados — V7 Universal: OK
+11:11:17 INFO     Estudiantes graduados — V8 Schema: OK
+11:11:17 INFO     Estudiantes graduados — V9 Cobertura: OK
+11:11:17 INFO     Estudiantes graduados — V10 Año-archivo: OK
+11:11:17 INFO     Estudiantes graduados: 12 archivos, 505,853 leidas, 0 filtradas, 505,853 finales, 42 cols, 5.87 MB, 24.5s
+11:11:19 INFO     Consolidado — V-Filas: OK
+11:11:19 INFO     Consolidado — V-Tipos: OK
+11:11:19 INFO     Consolidado — V-Poblacion: OK
+11:11:24 INFO     Consolidado: 3,090,345 filas, 46 cols, 29.37 MB, 5.7s
+11:11:24 INFO     Grupo 'Estudiantes admitidos': 12 archivos, 579,363 leidas, 0 filtradas, 579,363 finales, 5.95 MB, 29.6s [OK]
+11:11:24 INFO     Grupo 'Estudiantes inscritos': 12 archivos, 616,658 leidas, 7,456 filtradas, 609,202 finales, 5.58 MB, 30.9s [OK]
+11:11:24 INFO     Grupo 'Estudiantes matriculados en primer curso': 12 archivos, 549,909 leidas, 0 filtradas, 549,909 finales, 5.16 MB, 26.2s [OK]
+11:11:24 INFO     Grupo 'Estudiantes matriculados': 12 archivos, 846,018 leidas, 0 filtradas, 846,018 finales, 6.80 MB, 40.0s [OK]
+11:11:24 INFO     Grupo 'Estudiantes graduados': 12 archivos, 505,853 leidas, 0 filtradas, 505,853 finales, 5.87 MB, 24.5s [OK]
+11:11:24 INFO     TOTAL: 60 archivos, 3,097,801 leidas, 7,456 filtradas, 3,090,345 finales, 29.36 MB, 151.2s
+11:11:24 INFO     5/5 grupo(s) OK en 159.9s (2.7 min).
