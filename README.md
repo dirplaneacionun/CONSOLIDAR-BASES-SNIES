@@ -190,6 +190,8 @@ Por defecto, la raíz del proyecto es la carpeta que contiene `Scripts`. Puede m
 
 ### 7.1 Archivos por población
 
+Los archivos de las cinco poblaciones se descargan de las bases consolidadas del SNIES: <https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/>. Después de descargarlos se preparan manualmente: se conserva únicamente la tabla de datos y se renombra la hoja según su tipo (`Admitidos`, `Inscritos`, `Primer curso`, `Matriculados` o `Graduados`).
+
 Cada población dispone de una carpeta con un archivo `.xlsx` por año. Condiciones que la herramienta exige:
 
 | Condición | Detalle |

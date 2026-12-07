@@ -153,6 +153,19 @@ Los nombres de las cinco carpetas de población deben coincidir exactamente con 
 
 ### 4.2 Requisitos de los archivos Excel
 
+**Origen y preparación.** Los archivos de las cinco poblaciones se descargan de las bases consolidadas del SNIES: <https://snies.mineducacion.gov.co/portal/ESTADISTICAS/Bases-consolidadas/>. Cada archivo descargado se prepara manualmente antes de ubicarlo en su carpeta:
+
+1. Conserve únicamente la tabla de datos, con los encabezados en la fila 1.
+2. Renombre la hoja según su tipo:
+
+| Carpeta | Nombre de la hoja |
+|---|---|
+| `Estudiantes admitidos` | `Admitidos` |
+| `Estudiantes inscritos` | `Inscritos` |
+| `Estudiantes matriculados en primer curso` | `Primer curso` |
+| `Estudiantes matriculados` | `Matriculados` |
+| `Estudiantes graduados` | `Graduados` |
+
 | Requisito | Detalle |
 |---|---|
 | Formato | `.xlsx`. Los archivos que inician con `~$` (temporales de Excel) se ignoran. |
